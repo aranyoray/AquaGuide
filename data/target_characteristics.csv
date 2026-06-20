@@ -1,0 +1,11 @@
+index_key,display_name,wqp_characteristic_names,typical_unit,guideline_source,healthy_range,concern_threshold,source_datasets,primary_treatment
+ph,pH,pH,std units,EPA Secondary (SMCL),6.5-8.5,<6.5 or >8.5,epa_wqp_results; usgs_nwis_qw,pH neutralizer / soda-ash feed
+turbidity,Turbidity,Turbidity,NTU,EPA Treatment Technique,<=1 NTU,>5 NTU,epa_wqp_results; usgs_nwis_qw; sentinel2_l2a_sentinelhub,Sediment filtration + UV
+bod,Biochemical Oxygen Demand,"Biochemical oxygen demand, standard conditions; BOD",mg/L,Organic-pollution indicator,<2 mg/L,>8 mg/L,epa_wqp_results,Carbon filtration / aeration (source indicator)
+hardness,"Hardness (Ca, Mg)","Hardness, Ca, Mg; Total hardness; Calcium; Magnesium",mg/L as CaCO3,USGS classification,<120 (soft-moderate),>180 (very hard),epa_wqp_results; usgs_water_hardness,Water softener (NSF/ANSI 44)
+ndwi,Normalized Difference Water Index,"derived from B03,B08",index -1..1,McFeeters (1996),>0.3 = open water,turbidity/algae proxy shifts,sentinel2_l2a_sentinelhub; sentinel2_aws_earthsearch,Remote proxy (no direct treatment)
+lead,Lead,Lead,ug/L,EPA Action Level,0 ug/L,>15 ug/L,epa_wqp_results; epa_sdwa_lcr_samples,RO (NSF/ANSI 58) or NSF/ANSI 53 filter
+nitrate,Nitrate,Nitrate; Nitrate-N,mg/L as N,EPA MCL,<10 mg/L,>10 mg/L,epa_wqp_results; epa_echo_sdwa,RO or anion exchange
+arsenic,Arsenic,Arsenic,ug/L,EPA MCL,<10 ug/L,>10 ug/L,epa_wqp_results; epa_echo_sdwa,RO or activated alumina
+tds,Total Dissolved Solids,Total dissolved solids,mg/L,EPA Secondary (SMCL),<500 mg/L,>500 mg/L,epa_wqp_results,Reverse osmosis (NSF/ANSI 58)
+chlorine,Chlorine (taste/odor),Chlorine; Total residual chlorine,mg/L,EPA aesthetic,0.2-2 mg/L (treated),taste/odor complaints,epa_wqp_results,Activated carbon (NSF/ANSI 42)

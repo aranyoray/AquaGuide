@@ -1,0 +1,33 @@
+dataset_id,source_column,standard_name,data_type,unit,description,example_value,used_for
+sentinel2_l2a_sentinelhub,B03,green_reflectance,float,reflectance 0-1,"Green band (~560nm), 10m",0.082,NDWI/MNDWI numerator
+sentinel2_l2a_sentinelhub,B08,nir_reflectance,float,reflectance 0-1,"Near-infrared band (~842nm), 10m",0.041,NDWI
+sentinel2_l2a_sentinelhub,B11,swir_reflectance,float,reflectance 0-1,"Short-wave infrared (~1610nm), 20m",0.030,MNDWI (better built-up suppression)
+sentinel2_l2a_sentinelhub,SCL,scene_classification,int,class code,Scene classification layer (cloud/water/veg),6,Cloud/shadow masking
+sentinel2_l2a_sentinelhub,dataMask,valid_pixel_mask,int,0/1,Valid-data mask,1,Drop no-data pixels
+sentinel2_l2a_sentinelhub,acquisition_date,obs_date,date,YYYY-MM-DD,Image acquisition date,2024-07-12,Time index for the panel
+epa_wqp_results,MonitoringLocationIdentifier,station_id,string,n/a,Unique monitoring station ID,USGS-01646500,Join key to station/ZIP
+epa_wqp_results,ActivityStartDate,sample_date,date,YYYY-MM-DD,Date the sample was collected,2023-08-15,Monthly time index
+epa_wqp_results,CharacteristicName,parameter,string,n/a,Measured characteristic name,pH,Filter to BOD/pH/turbidity/hardness
+epa_wqp_results,ResultMeasureValue,value,float,varies,Measured numeric result,7.4,The measurement itself
+epa_wqp_results,ResultMeasure/MeasureUnitCode,unit,string,n/a,Unit of the result,mg/l,Unit normalization
+epa_wqp_results,ResultSampleFractionText,fraction,string,n/a,Sample fraction (total/dissolved),Total,Disambiguate hardness/metals
+epa_wqp_results,ResultDetectionConditionText,detection_flag,string,n/a,Non-detect / detection condition,Not Detected,Handle censored values
+epa_wqp_stations,LatitudeMeasure,latitude,float,deg,Station latitude,38.9476,Point-in-polygon to ZCTA
+epa_wqp_stations,LongitudeMeasure,longitude,float,deg,Station longitude,-77.1196,Point-in-polygon to ZCTA
+epa_wqp_stations,MonitoringLocationTypeName,station_type,string,n/a,Type of monitoring location,Stream,Filter to relevant water bodies
+epa_echo_sdwa,PWSID,pws_id,string,n/a,Public water system ID,CA1910067,Join across SDWA tables
+epa_echo_sdwa,CONTAMINANT_CODE,contaminant_code,string,n/a,SDWIS contaminant code,1040,Map to target characteristic
+epa_echo_sdwa,POPULATION_SERVED_COUNT,population_served,int,people,Population served by the system,120000,Weight/rank ZIP risk
+epa_sdwa_geographic_areas,ZIP_CODE_SERVED,zip,string,n/a,ZIP code served by the PWS,90012,User-ZIP -> PWS lookup
+epa_sdwa_lcr_samples,SAMPLE_MEASURE,lead_copper_value,float,mg/L,Lead/copper 90th-percentile sample value,0.012,Trigger lead-reduction products
+usgs_water_hardness,hardness_mg_l_CaCO3,hardness,float,mg/L as CaCO3,Water hardness,145,Ground-truth label for model
+usgs_water_hardness,hardness_class,hardness_class,string,n/a,soft/moderate/hard/very_hard,hard,Classification target + softener trigger
+census_zcta_gazetteer,GEOID,zcta,string,n/a,5-digit ZCTA code,90012,Primary ZIP key
+census_zcta_gazetteer,INTPTLAT,zip_lat,float,deg,ZCTA internal-point latitude,34.0608,User location anchor
+census_zcta_gazetteer,INTPTLONG,zip_lon,float,deg,ZCTA internal-point longitude,-118.2380,User location anchor
+hud_usps_zip_crosswalk,RES_RATIO,res_ratio,float,ratio 0-1,Residential address share for ZIP-county pair,0.83,Weight multi-county ZIPs
+nsf_dwtu_listings,nsf_ansi_standard,standard,string,n/a,NSF/ANSI standard certified against,NSF/ANSI 53,Match to contaminant need
+nsf_dwtu_listings,reduction_claims,claims,string,n/a,Contaminants the unit is certified to reduce,Lead; Cyst; VOC,Rank products vs water profile
+amazon_paapi,ASIN,asin,string,n/a,Amazon product identifier,B07XYZ1234,Product link/price key
+amazon_paapi,Offers.Listings.Price,price,float,USD,Current listing price,189.99,Show price to user
+amazon_paapi,DetailPageURL,product_url,string,n/a,Affiliate product URL,https://www.amazon.com/dp/B07XYZ1234,Embed buy link

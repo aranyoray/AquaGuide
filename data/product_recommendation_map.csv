@@ -1,0 +1,12 @@
+condition,trigger_rule,recommended_category,nsf_ansi_standard,key_components,install_scope,example_use
+High hardness,hardness > 120 mg/L as CaCO3,Water softener / conditioner,NSF/ANSI 44,ion-exchange resin tank; brine tank,whole-house,Protect water heater & appliances from scale
+Very hard + heating need,hardness > 180 AND heating demand,Water heater + scale control,NSF/ANSI 44; heater listing,tankless/heat-pump heater; scale inhibitor,whole-house,Spec's 'heater' category
+Lead present,lead > 15 ug/L OR LCR PB90 high,RO or lead-reduction filter,NSF/ANSI 58; NSF/ANSI 53,RO membrane; carbon block,point-of-use (kitchen),Reduce lead at drinking tap
+High TDS / brackish,TDS > 500 mg/L,Reverse osmosis system,NSF/ANSI 58,RO membrane; pre/post carbon,point-of-use,Lower dissolved solids / taste
+High turbidity / sediment,turbidity > 5 NTU,Sediment pre-filtration,NSF/ANSI 42 (mechanical),spin-down; pleated sediment filter,whole-house,Protect downstream units
+Microbial risk,BOD high OR surface source OR coliform present,UV disinfection + fine filtration,NSF/ANSI 55; NSF/ANSI 244; NSF P231,UV reactor; 1-micron prefilter,whole-house / well,Inactivate pathogens
+Chlorine taste/odor,chlorine detected OR taste complaints,Activated carbon filter,NSF/ANSI 42,GAC or carbon block,POU / whole-house,Improve taste & odor
+Low / corrosive pH,pH < 6.5,pH neutralizer,acid-neutralizing media,calcite/magnesia tank; soda-ash feed,whole-house,Reduce pipe corrosion & leaching
+Arsenic / nitrate,arsenic > 10 ug/L OR nitrate > 10 mg/L,RO or specialty media,NSF/ANSI 58; NSF/ANSI 53,RO; activated alumina; anion exchange,point-of-use,Remove regulated inorganics
+Emerging contaminants,PFAS or pharmaceuticals detected,RO + advanced carbon,NSF/ANSI 58; NSF/ANSI 53; NSF/ANSI 401; NSF P473,RO; catalytic carbon,point-of-use,Reduce PFAS/emerging compounds
+Industrial / high-volume,industrial or commercial demand,Commercial RO / multimedia,NSF/ANSI 58; NSF/ANSI 61,multimedia filter; commercial RO skid,industrial,Spec's 'industrial' category

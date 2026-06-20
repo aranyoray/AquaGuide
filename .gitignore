@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Downloaded / generated raw data (keep only the curated catalog CSVs in data/)
+data/raw/
+data/cache/
+*.parquet
+*.tif
+*.tiff
+*.zip
+*.shp
+*.dbf
+*.shx
+
+# Secrets / credentials (Sentinel Hub, Amazon PA-API, HUD token)
+.env
+*.secret
+credentials.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
